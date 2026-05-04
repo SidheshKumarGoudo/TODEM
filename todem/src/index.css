@@ -1,0 +1,49 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --todem-purple: #7C3AED;
+  --todem-purple-light: #EDE9FE;
+  --todem-yellow: #F59E0B;
+  --todem-yellow-light: #FEF3C7;
+  --todem-pink: #EC4899;
+  --todem-pink-light: #FCE7F3;
+  --todem-green: #10B981;
+  --todem-green-light: #D1FAE5;
+  --todem-blue: #3B82F6;
+  --todem-blue-light: #DBEAFE;
+  --todem-orange: #F97316;
+  --todem-orange-light: #FFEDD5;
+  --bg: #FFF9F0;
+  --surface: #FFFFFF;
+  --text-dark: #1E1B4B;
+  --text-mid: #6B7280;
+  --radius-sm: 12px;
+  --radius-md: 20px;
+  --radius-lg: 32px;
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.06);
+  --shadow-md: 0 8px 32px rgba(0,0,0,0.10);
+  --shadow-lg: 0 20px 60px rgba(0,0,0,0.14);
+}
+
+html, body, #root {
+  height: 100%;
+  font-family: 'Nunito', sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+button {
+  cursor: pointer;
+  font-family: 'Nunito', sans-serif;
+  border: none;
+  outline: none;
+}
+
+input {
+  font-family: 'Nunito', sans-serif;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #D1D5DB; border-radius: 99px; }
